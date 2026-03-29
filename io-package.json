@@ -1,0 +1,151 @@
+{
+  "common": {
+    "name": "miio-ai",
+    "version": "0.1.0",
+    "news": {
+      "0.1.0": {
+        "en": "Stabilized startup and runtime error handling to prevent boot loops. Improved device registration guards and updated ioBroker dependencies.",
+        "de": "Start- und Laufzeit-Fehlerbehandlung stabilisiert, um Boot-Loops zu verhindern. Schutzprüfungen bei der Geräte-Registrierung verbessert und ioBroker-Abhängigkeiten aktualisiert.",
+        "ru": "Стабилизирована обработка ошибок запуска и выполнения, чтобы предотвратить циклы перезапуска. Улучшены проверки регистрации устройств и обновлены зависимости ioBroker.",
+        "pt": "Estabilizado o tratamento de erros de inicialização e execução para evitar loops de inicialização. Melhoradas as verificações de registo de dispositivos e atualizadas as dependências do ioBroker.",
+        "nl": "Afhandeling van opstart- en runtimefouten gestabiliseerd om bootloops te voorkomen. Controles bij apparaatregistratie verbeterd en ioBroker-afhankelijkheden bijgewerkt.",
+        "fr": "Gestion des erreurs au démarrage et à l’exécution stabilisée pour éviter les boucles de démarrage. Vérifications d’enregistrement des appareils améliorées et dépendances ioBroker mises à jour.",
+        "it": "Stabilizzata la gestione degli errori di avvio e runtime per prevenire i boot loop. Migliorati i controlli di registrazione dei dispositivi e aggiornate le dipendenze ioBroker.",
+        "es": "Se estabilizó el manejo de errores de inicio y ejecución para evitar bucles de arranque. Se mejoraron las validaciones de registro de dispositivos y se actualizaron las dependencias de ioBroker.",
+        "pl": "Ustabilizowano obsługę błędów uruchamiania i pracy, aby zapobiec pętlom restartów. Ulepszono walidację rejestracji urządzeń i zaktualizowano zależności ioBroker.",
+        "zh-cn": "稳定了启动和运行时错误处理，以防止启动循环。改进了设备注册保护并更新了 ioBroker 依赖项。"
+      },
+      "0.0.6": {
+        "en": "Add power load for chuangmi plug",
+        "de": "Fügen Sie die Stromlast für den Chuangmi-Stecker hinzu",
+        "ru": "Добавить нагрузку на разъем Chuangmi",
+        "pt": "Adicionar carga de energia para o plugue chuangmi",
+        "nl": "Voeg vermogensbelasting toe voor de chuangmi-stekker",
+        "fr": "Ajouter de la puissance pour la prise chuangmi",
+        "it": "Aggiungi carico per la spina di chuangmi",
+        "es": "Añadir carga de potencia para el enchufe chuangmi",
+        "pl": "Dodaj obciążenie dla wtyczki chuangmi",
+        "zh-cn": "为chuangmi插头增加电源负载"
+      },
+      "0.0.5": {
+        "en": "Fix URL mis-match issue ",
+        "de": "Korrigieren Sie das Problem der fehlerhaften Zuordnung von URLs",
+        "ru": "Устранить проблему несоответствия URL",
+        "pt": "Corrigir problema de correspondência incorreta de URL",
+        "nl": "Fix probleem met URL mis-match",
+        "fr": "Correction du problème de correspondance des URL",
+        "it": "Correggi il problema di corrispondenza errata nell'URL",
+        "es": "Solucionar problema de falta de coincidencia de URL",
+        "pl": "Napraw problem z niewłaściwym dopasowaniem adresu URL",
+        "zh-cn": "修复网址不匹配问题"
+      },
+      "0.0.4": {
+        "en": "Add yunmi water purifier support. Perfect unit test",
+        "de": "Fügen Sie Yunmi-Wasserreiniger hinzu. Perfekter Gerätetest",
+        "ru": "Добавьте поддержку очистителя воды yunmi. Идеальный юнит тест",
+        "pt": "Adicione o suporte do purificador de água yunmi. Teste unitário perfeito",
+        "nl": "Voeg yunmi waterzuiveringsinstallatie-ondersteuning toe. Perfecte unit test",
+        "fr": "Ajoutez un support pour purificateur d'eau yunmi. Test unitaire parfait",
+        "it": "Aggiungi il supporto depuratore d'acqua yunmi. Test dell'unità perfetto",
+        "es": "Añadir soporte purificador de agua yunmi. Prueba de unidad perfecta",
+        "pl": "Dodaj wsparcie oczyszczania wody yunmi. Doskonały test jednostkowy",
+        "zh-cn": "添加yunmi净水器支持。完善单元测试"
+      },
+      "0.0.3": {
+        "en": "Add value mapper function. Add CommandInPara command",
+        "de": "Fügen Sie die Value-Mapper-Funktion hinzu. Fügen Sie den Befehl CommandInPara hinzu",
+        "ru": "Добавить функцию сопоставления значений. Добавить команду CommandInPara",
+        "pt": "Adicione a função de mapeador de valor. Adicionar comando CommandInPara",
+        "nl": "Waarde-mapper-functie toevoegen. CommandInPara-opdracht toevoegen",
+        "fr": "Ajouter une fonction de mappeur de valeur. Ajouter une commande CommandInPara",
+        "it": "Aggiungi la funzione di mappatura dei valori. Aggiungi il comando CommandInPara",
+        "es": "Agregar función de mapeador de valor. Agregar Comando CommandInPara",
+        "pl": "Funkcja dodawania mapowania wartości. Dodaj polecenie CommandInPara",
+        "zh-cn": "添加值映射器功能。添加CommandInPara命令"
+      },
+      "0.0.2": {
+        "en": "Add new device support. Fix some TS lint error",
+        "de": "Neue Geräteunterstützung hinzufügen. Beheben Sie einen TS-Fusselfehler",
+        "ru": "Добавить поддержку нового устройства. Исправить ошибку TS lint",
+        "pt": "Adicionar novo suporte ao dispositivo. Corrigir algum erro de fiapos TS",
+        "nl": "Voeg nieuwe apparaatondersteuning toe. Fix een TS lint fout",
+        "fr": "Ajouter un nouveau support de périphérique. Correction d'une erreur de peluches TS",
+        "it": "Aggiungi nuovo supporto per dispositivo. Correggere alcuni errori di lint TS",
+        "es": "Añadir nuevo soporte de dispositivo. Solucionar algunos errores de pelusa TS",
+        "pl": "Dodaj nową obsługę urządzenia. Napraw niektóre błędy linków TS",
+        "zh-cn": "添加新设备支持。修复一些TS lint错误"
+      },
+      "0.0.1": {
+        "en": "initial release",
+        "de": "Erstveröffentlichung",
+        "ru": "Начальная версия",
+        "pt": "lançamento inicial",
+        "nl": "Eerste uitgave",
+        "fr": "Première version",
+        "it": "Versione iniziale",
+        "es": "Versión inicial",
+        "pl": "Pierwsze wydanie",
+        "zh-cn": "首次提交"
+      }
+    },
+    "title": "Xiaomi miIO protocol device AI",
+    "titleLang": {
+      "en": "Xiaomi miIO protocol device AI",
+      "de": "Xiaomi miIO protocol device AI",
+      "ru": "Xiaomi miIO protocol device AI",
+      "pt": "Xiaomi miIO protocol device AI",
+      "nl": "Xiaomi miIO protocol device AI",
+      "fr": "Xiaomi miIO protocol device AI",
+      "it": "Xiaomi miIO protocol device AI",
+      "es": "Xiaomi miIO protocol device AI",
+      "pl": "Xiaomi miIO protocol device AI",
+      "zh-cn": "Xiaomi miIO protocol device AI"
+    },
+    "desc": {
+      "en": "This adapter controls devices which followed miIO protocol.",
+      "de": "Dieser Adapter steuert Geräte, die dem miIO-Protokoll folgen.",
+      "ru": "Этот адаптер управляет устройствами, которые следуют протоколу miIO.",
+      "pt": "Este adaptador controla dispositivos que seguiram o protocolo miIO.",
+      "nl": "Deze adapter bestuurt apparaten die het miIO-protocol volgden.",
+      "fr": "Cet adaptateur contrôle les périphériques qui ont suivi le protocole miIO.",
+      "it": "Questo adattatore controlla i dispositivi che seguono il protocollo miIO.",
+      "es": "Este adaptador controla dispositivos que siguieron el protocolo miIO.",
+      "pl": "Ten adapter steruje urządzeniami, które następują po protokole miIO.",
+      "zh-cn": "该适配器控制遵循miIO协议的设备。"
+    },
+    "authors": [
+      "SchumyHao <schumyhaojl@126.com>"
+    ],
+    "keywords": [
+      "ioBroker",
+      "template",
+      "Smart Home",
+      "home automation"
+    ],
+    "license": "MIT",
+    "platform": "Javascript/Node.js",
+    "main": "main.js",
+    "icon": "miio.png",
+    "enabled": true,
+    "extIcon": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/ioBroker.miio-ai/master/admin/miio.png",
+    "readme": "https://github.com/YOUR_GITHUB_USERNAME/ioBroker.miio-ai/blob/master/README.md",
+    "loglevel": "info",
+    "mode": "daemon",
+    "type": "iot-systems",
+    "compact": true,
+    "materialize": true,
+    "materializeTab": true,
+    "dependencies": [
+      {
+        "admin": ">=3.0.0"
+      }
+    ]
+  },
+  "native": {
+    "autoDiscover": true,
+    "autoDiscoverTimeout": "30",
+    "devices": []
+  },
+  "objects": [],
+  "instanceObjects": []
+}
